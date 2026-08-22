@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1760 1180" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="0" width="1760" height="1180" fill="#f7f7f5"/>
+<text x="880.0" y="42" font-size="26" font-weight="700" text-anchor="middle" fill="#111">PID Line-Follower Robot &#8212; Wiring Schematic</text>
+<text x="880.0" y="66" font-size="14" text-anchor="middle" fill="#555">Arduino Uno R4 WiFi &#183; TB6612FNG motor driver &#183; Pololu QTRX-8RC &#183; 2&#215; Pololu HPCB 12V N20 motors &#183; 3S Li-ion + buck converter</text>
+<rect x="1354" y="73" width="330" height="120" rx="6" fill="#ffffff" stroke="#ccc" stroke-width="1.2"/>
+<text x="1370" y="91" font-size="13" font-weight="700" fill="#111">Legend</text>
+<path d="M 1370 109 L 1404 109" fill="none" stroke="#cc2222" stroke-width="3" stroke-linejoin="round"/>
+<text x="1412" y="113" font-size="12.5" fill="#333">Power (VM / battery, ~11.1V)</text>
+<path d="M 1370 131 L 1404 131" fill="none" stroke="#e08a00" stroke-width="3" stroke-linejoin="round"/>
+<text x="1412" y="135" font-size="12.5" fill="#333">Regulated 5V (buck output)</text>
+<path d="M 1370 153 L 1404 153" fill="none" stroke="#111111" stroke-width="2.6" stroke-linejoin="round"/>
+<text x="1412" y="157" font-size="12.5" fill="#333">GND (common return)</text>
+<path d="M 1370 175 L 1404 175" fill="none" stroke="#2255cc" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="1412" y="179" font-size="12.5" fill="#333">Digital / analog signal</text>
+<rect x="100" y="130" width="260" height="380" rx="8" fill="#eef3ff" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="230.0" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="middle">Pololu QTRX-8RC</text>
+<line x1="110" y1="166" x2="350" y2="166" stroke="#ccc" stroke-width="1.4"/>
+<text x="230.0" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#555" text-anchor="middle" font-style="italic">8-channel IR reflectance sensor array</text>
+<circle cx="360" cy="210" r="3" fill="#111"/>
+<text x="368" y="214" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">1 (S1)</text>
+<circle cx="360" cy="240" r="3" fill="#111"/>
+<text x="368" y="244" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">2</text>
+<circle cx="360" cy="270" r="3" fill="#111"/>
+<text x="368" y="274" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">3</text>
+<circle cx="360" cy="300" r="3" fill="#111"/>
+<text x="368" y="304" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">4</text>
+<circle cx="360" cy="330" r="3" fill="#111"/>
+<text x="368" y="334" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">5</text>
+<circle cx="360" cy="360" r="3" fill="#111"/>
+<text x="368" y="364" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">6</text>
+<circle cx="360" cy="390" r="3" fill="#111"/>
+<text x="368" y="394" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">7</text>
+<circle cx="360" cy="420" r="3" fill="#111"/>
+<text x="368" y="424" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">8 (S8)</text>
+<circle cx="360" cy="450" r="3" fill="#111"/>
+<text x="368" y="454" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">LEDON</text>
+<circle cx="100" cy="210" r="3" fill="#111"/>
+<text x="92" y="214" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">VCC</text>
+<circle cx="100" cy="240" r="3" fill="#111"/>
+<text x="92" y="244" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">GND</text>
+<rect x="820" y="130" width="300" height="420" rx="8" fill="#eafaf0" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="970.0" y="156" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="middle">Arduino Uno R4 WiFi</text>
+<line x1="830" y1="166" x2="1110" y2="166" stroke="#ccc" stroke-width="1.4"/>
+<text x="970.0" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#555" text-anchor="middle" font-style="italic">microcontroller running PID line-follow code</text>
+<circle cx="820" cy="210" r="3" fill="#111"/>
+<text x="828" y="214" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">D2</text>
+<circle cx="820" cy="240" r="3" fill="#111"/>
+<text x="828" y="244" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">D3</text>
+<circle cx="820" cy="270" r="3" fill="#111"/>
+<text x="828" y="274" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">D4</text>
+<circle cx="820" cy="300" r="3" fill="#111"/>
+<text x="828" y="304" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">A0</text>
+<circle cx="820" cy="330" r="3" fill="#111"/>
+<text x="828" y="334" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">A1</text>
+<circle cx="820" cy="360" r="3" fill="#111"/>
+<text x="828" y="364" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">A2</text>
+<circle cx="820" cy="390" r="3" fill="#111"/>
+<text x="828" y="394" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">A3</text>
+<circle cx="820" cy="420" r="3" fill="#111"/>
+<text x="828" y="424" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">A4</text>
+<circle cx="820" cy="450" r="3" fill="#111"/>
+<text x="828" y="454" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">D12</text>
+<circle cx="1120" cy="210" r="3" fill="#111"/>
+<text x="1128" y="214" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">5V</text>
+<circle cx="1120" cy="240" r="3" fill="#111"/>
+<text x="1128" y="244" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">GND</text>
+<circle cx="860" cy="550" r="3" fill="#111"/>
+<text x="860" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D5</text>
+<circle cx="896" cy="550" r="3" fill="#111"/>
+<text x="896" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D6</text>
+<circle cx="932" cy="550" r="3" fill="#111"/>
+<text x="932" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D7</text>
+<circle cx="968" cy="550" r="3" fill="#111"/>
+<text x="968" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D8</text>
+<circle cx="1004" cy="550" r="3" fill="#111"/>
+<text x="1004" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D9</text>
+<circle cx="1040" cy="550" r="3" fill="#111"/>
+<text x="1040" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D10</text>
+<circle cx="1076" cy="550" r="3" fill="#111"/>
+<text x="1076" y="558" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">D11</text>
+<path d="M 360 210 L 820 210" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 240 L 820 240" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 270 L 820 270" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 300 L 820 300" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 330 L 820 330" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 360 L 820 360" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 390 L 820 390" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 420 L 820 420" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M 360 450 L 820 450" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="820" y="660" width="300" height="340" rx="8" fill="#fff2e9" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="970.0" y="686" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="middle">TB6612FNG Motor Driver</text>
+<line x1="830" y1="696" x2="1110" y2="696" stroke="#ccc" stroke-width="1.4"/>
+<text x="970.0" y="712" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#555" text-anchor="middle" font-style="italic">dual H-bridge driver</text>
+<circle cx="860" cy="660" r="3" fill="#111"/>
+<text x="860" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">PWMA</text>
+<path d="M 860 550 L 860 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="896" cy="660" r="3" fill="#111"/>
+<text x="896" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">AIN1</text>
+<path d="M 896 550 L 896 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="932" cy="660" r="3" fill="#111"/>
+<text x="932" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">AIN2</text>
+<path d="M 932 550 L 932 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="968" cy="660" r="3" fill="#111"/>
+<text x="968" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">STBY</text>
+<path d="M 968 550 L 968 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="1004" cy="660" r="3" fill="#111"/>
+<text x="1004" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">BIN1</text>
+<path d="M 1004 550 L 1004 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="1040" cy="660" r="3" fill="#111"/>
+<text x="1040" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">BIN2</text>
+<path d="M 1040 550 L 1040 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="1076" cy="660" r="3" fill="#111"/>
+<text x="1076" y="650" font-family="Consolas, monospace" font-size="12" fill="#111" text-anchor="middle">PWMB</text>
+<path d="M 1076 550 L 1076 660" fill="none" stroke="#2255cc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="820" cy="690" r="3" fill="#e08a00"/>
+<text x="812" y="694" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">VCC</text>
+<circle cx="820" cy="718" r="3" fill="#111111"/>
+<text x="812" y="722" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">GND</text>
+<circle cx="820" cy="746" r="3" fill="#cc2222"/>
+<text x="812" y="750" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">VM</text>
+<circle cx="1120" cy="730" r="3" fill="#555"/>
+<text x="1128" y="734" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">AO1</text>
+<circle cx="1120" cy="760" r="3" fill="#555"/>
+<text x="1128" y="764" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">AO2</text>
+<circle cx="1120" cy="790" r="3" fill="#555"/>
+<text x="1128" y="794" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">BO1</text>
+<circle cx="1120" cy="820" r="3" fill="#555"/>
+<text x="1128" y="824" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">BO2</text>
+<rect x="1250" y="695" width="220" height="100" rx="8" fill="#f3f0ff" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="1360.0" y="721" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111" text-anchor="middle">Left N20 Motor</text>
+<line x1="1260" y1="731" x2="1460" y2="731" stroke="#ccc" stroke-width="1.4"/>
+<text x="1360.0" y="747" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#555" text-anchor="middle" font-style="italic">Pololu HPCB 12V N20</text>
+<circle cx="1250" cy="733" r="3" fill="#111"/>
+<text x="1242" y="737" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">A01</text>
+<circle cx="1250" cy="763" r="3" fill="#111"/>
+<text x="1242" y="767" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">A02</text>
+<rect x="1250" y="825" width="220" height="100" rx="8" fill="#f3f0ff" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="1360.0" y="851" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111" text-anchor="middle">Right N20 Motor</text>
+<line x1="1260" y1="861" x2="1460" y2="861" stroke="#ccc" stroke-width="1.4"/>
+<text x="1360.0" y="877" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#555" text-anchor="middle" font-style="italic">Pololu HPCB 12V N20</text>
+<circle cx="1250" cy="863" r="3" fill="#111"/>
+<text x="1242" y="867" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">B01</text>
+<circle cx="1250" cy="893" r="3" fill="#111"/>
+<text x="1242" y="897" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">B02</text>
+<path d="M 1120 730 L 1225 730 L 1225 733 L 1250 733" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1120 760 L 1235 760 L 1235 763 L 1250 763" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1120 790 L 1235 790 L 1235 863 L 1250 863" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1120 820 L 1225 820 L 1225 893 L 1250 893" fill="none" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<rect x="70" y="780" width="220" height="130" rx="8" fill="#ffecec" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="180.0" y="806" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="middle">3S Li-ion Battery</text>
+<line x1="80" y1="816" x2="280" y2="816" stroke="#ccc" stroke-width="1.4"/>
+<text x="180.0" y="832" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle" font-style="italic">~11.1V nominal (10&#8211;12.6V)</text>
+<circle cx="290" cy="858" r="3" fill="#cc2222"/>
+<text x="298" y="862" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">+</text>
+<circle cx="290" cy="888" r="3" fill="#111111"/>
+<text x="298" y="892" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">&#8722;</text>
+<rect x="360" y="842" width="90" height="32" rx="6" fill="#ffffff" stroke="#111" stroke-width="2"/>
+<text x="405.0" y="863.0" font-size="13" text-anchor="middle" fill="#111">SWITCH</text>
+<path d="M 290 858 L 360 858" fill="none" stroke="#cc2222" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M 450 858 L 490 858" fill="none" stroke="#cc2222" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="490" cy="858" r="3" fill="#cc2222"/>
+<rect x="530" y="780" width="200" height="130" rx="8" fill="#fff9e6" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="630.0" y="806" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#111" text-anchor="middle">Buck Converter</text>
+<line x1="540" y1="816" x2="720" y2="816" stroke="#ccc" stroke-width="1.4"/>
+<text x="630.0" y="832" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#555" text-anchor="middle" font-style="italic">step-down to 5V logic rail</text>
+<circle cx="530" cy="858" r="3" fill="#cc2222"/>
+<text x="522" y="862" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">VIN+</text>
+<circle cx="530" cy="888" r="3" fill="#111111"/>
+<text x="522" y="892" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="end">VIN&#8722;</text>
+<circle cx="730" cy="858" r="3" fill="#e08a00"/>
+<text x="738" y="862" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">5V OUT</text>
+<circle cx="730" cy="888" r="3" fill="#111111"/>
+<text x="738" y="892" font-family="Consolas, monospace" font-size="13" fill="#111" text-anchor="start">GND</text>
+<path d="M 490 858 L 490 858 L 530 858" fill="none" stroke="#cc2222" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 290 888 L 310 888 L 310 888 L 530 888" fill="none" stroke="#111111" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 490 858 L 490 746 L 820 746" fill="none" stroke="#cc2222" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M 730 858 L 770 858" fill="none" stroke="#e08a00" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 770 858 L 770 690 L 820 690" fill="none" stroke="#e08a00" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 770 858 L 770 40 L 1160 40 L 1160 210 L 1120 210" fill="none" stroke="#e08a00" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 770 40 L 60 40 L 60 210 L 100 210" fill="none" stroke="#e08a00" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 730 888 L 795 888" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 795 888 L 795 718 L 820 718" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 795 888 L 795 25 L 1185 25 L 1185 240 L 1120 240" fill="none" stroke="#111111" stroke-width="2.0" stroke-linejoin="round"/>
+<path d="M 795 25 L 35 25 L 35 240 L 100 240" fill="none" stroke="#111111" stroke-width="2.0" stroke-linejoin="round"/>
+<rect x="70" y="970" width="1400" height="150" rx="8" fill="#ffffff" stroke="#ccc" stroke-width="1.2"/>
+<text x="86" y="996" font-size="14" font-weight="700" fill="#111">Notes</text>
+<text x="86" y="1020" font-size="12.5" fill="#333">&#8226; SWITCH gates raw battery+ to BOTH the TB6612FNG VM pin and the buck converter input, so the whole robot powers on/off together.</text>
+<text x="86" y="1040" font-size="12.5" fill="#333">&#8226; Buck converter supplies the common 5V logic rail for Arduino 5V, TB6612FNG VCC, and QTRX VCC &#8212; keep this separate from VM (motor power).</text>
+<text x="86" y="1060" font-size="12.5" fill="#333">&#8226; All GNDs (battery&#8722;, buck, Arduino, TB6612FNG, QTRX) must be tied to one common ground &#8212; do not let motor and logic grounds float apart.</text>
+<text x="86" y="1080" font-size="12.5" fill="#333">&#8226; TB6612FNG STBY (D8) must be driven HIGH for the driver to run &#8212; tie to 5V directly if you don't want to control it from a pin.</text>
+<text x="86" y="1100" font-size="12.5" fill="#333">&#8226; QTRX LEDON (D12) is optional; drive HIGH to enable the IR emitters, or tie to 5V permanently if always-on is fine.</text>
+</svg>
